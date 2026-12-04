@@ -1,13 +1,8 @@
 <div align="center">
 
-```
- ███╗   ███╗ ██████╗ ███████╗██╗  ██╗    ██╗   ██╗██████╗
- ████╗ ████║██╔════╝ ██╔════╝██║  ██║    ██║   ██║██╔══██╗
- ██╔████╔██║██║  ███╗███████╗███████║    ██║   ██║██████╔╝
- ██║╚██╔╝██║██║   ██║╚════██║╚════██║    ╚██╗ ██╔╝██╔══██╗
- ██║ ╚═╝ ██║╚██████╔╝███████║     ██║     ╚████╔╝ ██║  ██║
- ╚═╝     ╚═╝ ╚═════╝ ╚══════╝     ╚═╝      ╚═══╝  ╚═╝  ╚═╝
-```
+
+
+<img width="1376" height="768" alt="Gemini_Generated_Image_pmn09upmn09upmn0" src="https://github.com/user-attachments/assets/dd59a6c9-d44f-4be6-ad53-53f9870aa755" />
 
 ### METAL GEAR SOLID 4: Guns of the Patriots — Master Collection (PC) — in VR
 
