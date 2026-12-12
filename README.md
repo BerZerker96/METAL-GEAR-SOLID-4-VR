@@ -13,7 +13,7 @@
 
 *Real 3D. Your head is the camera. The game draws both eyes itself.*
 
-![Uploading mgs444.jpg…]()
+<img width="6878" height="1322" alt="mgs444" src="https://github.com/user-attachments/assets/40a62b25-1120-45aa-a94e-d05cccc7822c" />
 
 
 
