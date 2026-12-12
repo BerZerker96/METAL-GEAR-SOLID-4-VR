@@ -13,6 +13,11 @@
 
 *Real 3D. Your head is the camera. The game draws both eyes itself.*
 
+![Uploading mgs444.jpg…]()
+
+
+
+
 **[🚀 Install](#-install)** · **[🎮 Features](#-features)** · **[🥽 Headsets](#-headsets)** · **[⌨️ Controls](#%EF%B8%8F-controls)** · **[🛠️ Help](#%EF%B8%8F-help)** · **[🙏 Credits](#-credits)**
 
 </div>
@@ -21,11 +26,12 @@
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+
 ## 🚀 Install
 
 | Step | |
 |:-:|---|
-| **1** | Copy `version.dll` and `mgs4vr_config.txt` into the game folder, next to `mgs4.exe` |
+| **1** | Open the **`Mod`** folder and copy `version.dll` and `mgs4vr_config.txt` into the game folder, next to `mgs4.exe` |
 | **2** | Start your VR software |
 | **3** | Start the game — it goes windowed, DirectX 11 and full headset resolution by itself |
 
@@ -39,56 +45,28 @@
 
 ## 🎮 Features
 
-### 🌍 In the world
-
 | | |
 |---|---|
-| 👁️ **Native stereo** | The game renders both eyes in the same frame — true 3D at full frame rate. No alternate-eye, no reconstruction. |
-| 🧭 **6DoF tracking** | Look, lean and crouch — in gameplay and in realtime cutscenes. |
-| 🎯 **Head aim** | Snake and his weapon turn to where you look — the view stays put. Off · while `L2` · always, speed up to 5. |
-| 🧍 **First person** | `End` puts you in Snake's eyes, fixed to his head bone — also while aiming, optionally in cutscenes too. |
-| 🧘 **Decoupled pitch** | The game camera's tilt never tilts your view: the horizon stays level. |
-| 🪟 **HUD in each eye** | In its own shape, sized and placed for VR, with width / height scale. |
-| 🚫 **No pop-in** | The game culls with both eyes' view plus a margin — nothing vanishes at the edges or on quick turns. |
+| 👁️ **Native stereo** | The game draws both eyes itself, every frame — real 3D at full rate. |
+| 🧭 **6DoF** | Look, lean and crouch, in gameplay and realtime cutscenes. |
+| 🎥 **Three cameras** | Game camera · over the shoulder · first person — hold `D-pad down` to switch. Each has its own offsets. |
+| 🟡 **Aim dot** | Hold `L2`: a soft dot shows where the shot really lands, in every camera. |
+| 🎯 **Head aim** | Snake and his weapon turn to where you look (off · while `L2` · always). |
+| 🧘 **Level horizon** | The game camera's tilt never tilts your view. |
+| 🪟 **HUD & menus** | HUD in each eye; item / weapon wheels in 3D; pause menu flat and readable. |
+| 🎬 **Theater** | Pre-rendered cutscenes on a big screen in the dark. |
+| ⏩ **Game speed** | Up to 3x faster; VR and head tracking stay real time. |
+| 🎨 **Clean picture** | Game FXAA, depth of field and motion blur off; own light FXAA, colour and sharpness controls. |
+| ⚡ **Smooth** | Frame cap at your headset's refresh rate, eye-shaped rendering, headset work first on the GPU, frame generation supported. |
 
-### 🖥️ On screens
-
-| | |
-|---|---|
-| 🎬 **Theater** | Pre-rendered cutscenes on a big screen in the dark, black bars cut off. |
-| 🎒 **Item & weapon menus** | Stay in 3D around you. |
-| 📋 **Pause menu & Options** | Shown whole and flat in both eyes. The title menu stays in VR. |
-
-### 🎨 Picture
-
-| | |
-|---|---|
-| ✂️ **Game's forced FXAA off** | Replaced by the mod's own lighter FXAA. |
-| 🔍 **Depth of field off** · 💨 **Motion blur off** | Your eyes do the focusing. Comfort first. |
-| 🌈 **Game tint / old-film filter** | On or off — both eyes always alike (tint off by default). |
-| 🎚️ **Post process** | Saturation, sharpness, colour tone, contrast, gamma, yellow-tint removal, Dehaze. |
-| 🚀 **Frame rate** | The game's 60 fps cap raised to your headset's refresh rate. |
-| ⚡ **Foveated rendering** | Full detail ahead, fewer shaded pixels at the edges (NVIDIA GTX 16 / RTX). |
-| 🌫️ **Edge fill** | No black void around the view, even at low fps. |
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ## 🥽 Headsets
 
-Every eye is taken exactly as the headset reports it.
+Any OpenXR headset and runtime (SteamVR, Meta / Link, Virtual Desktop, Pimax, WMR, Varjo). Canted, asymmetric, tall and
+wide eyes are each rendered in their own shape at full resolution.
 
-| Display | What happens |
-|---|---|
-| 📐 **Canted** (Pimax …) | Each eye renders along its own direction; the HUD sits on one spot for both eyes. |
-| ↔️ **Asymmetric** | Each eye's own off-centre frustum — nothing stretched or cropped. |
-| ⬆️ **Tall or wide eyes** | Each eye's own shape at full resolution; the HUD stays 16:9. |
-| 🌐 **Very wide FOV** | The HUD stays inside a readable field. |
-| 🔌 **Any runtime** | SteamVR, Meta / Link, Virtual Desktop, Pimax, WMR, Varjo — OpenXR layers keep working. |
-
-> 📏 **Resolution:** at least your headset's full recommended resolution per eye, independent of your monitor.
-> **VR resolution scale** (View tab) goes up or down from there, at the next start.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ## ⌨️ Controls
 
@@ -96,7 +74,9 @@ Every eye is taken exactly as the headset reports it.
 |---|:-:|:-:|
 | 🎛️ VR panel | `Insert` | hold `L3 + R3` |
 | 🎯 Recenter | `Home` | |
-| 🧍 First person | `End` | |
+| 🎥 Switch camera | `Page Down` | hold `D-pad down` |
+| 🧍 First person on / off | `End` | |
+| 🟡 Aim (shows the dot) | | hold `L2` |
 | 👁️ Stereo → mono → screen | `F8` | |
 | 🖥️ Flat screen hold | `F6` | |
 | 🪟 HUD on / off | `F9` | |
@@ -108,7 +88,7 @@ Every eye is taken exactly as the headset reports it.
 
 ## 🛠️ Help
 
-- 🔄 Turn **motion smoothing off** (ASW / SteamVR Motion Smoothing / SSW) — it halves the frame rate.
+- 🐢 Hitches in heavy scenes? Lower **VR resolution scale** (View tab) a little, or use a lower headset refresh rate.
 - 🧩 Test **without other mods** that touch the game's rendering or camera.
 - 📄 Send **`MGS4VR\mgs4vr.log`** and **`MGS4VR\xrhost.log`** from the same run.
 
